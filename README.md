@@ -38,13 +38,13 @@ The app is not code-signed yet, so Windows may show a warning or block it. Only 
 When the app shows **Connected**, copy the **API address** from the Overview page and set it as the base URL of any OpenAI-compatible client, together with your Bool Tunnel API key:
 
 ```bash
-curl https://llm-tunnel-api.booljs.com/v1/chat/completions \
+curl https://llm-tunnel-api.booljs.com/openai/v1/chat/completions \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model": "YOUR_MODEL", "messages": [{"role": "user", "content": "Hello"}]}'
 ```
 
-Supported endpoints: `/v1/models`, `/v1/chat/completions`, `/v1/completions`, `/v1/embeddings` and `/v1/responses`.
+Supported endpoints: `/openai/v1/models`, `/openai/v1/chat/completions`, `/openai/v1/completions`, `/openai/v1/embeddings` and `/openai/v1/responses`.
 
 Closing the window keeps the tunnel running in the system tray, or in the menu bar on a Mac. To stop it, right-click the tray icon (click it on a Mac) and choose **Quit**.
 
